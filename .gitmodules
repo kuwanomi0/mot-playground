@@ -1,0 +1,3 @@
+[submodule "vendor/yolox"]
+	path = vendor/yolox
+	url = https://github.com/megvii-basedetection/yolox
